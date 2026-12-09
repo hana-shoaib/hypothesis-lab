@@ -1,20 +1,3 @@
-# from hypothesis import example, given, strategies as st
-# from boltons.strutils import camel2under
-
-#  Strategy: what inputs Hypothesis should generate.
-#  camel2under accepts any string, so we use st.text().
-# any_string = st.text()
-
-#  @given(any_string)
-#  def test_camel2under_output_has_no_uppercase(s):
-#      result = camel2under(s)
-#      assert not any(c.isupper() for c in result)
-
-# @given(any_string)
-# @example('ℂ')
-# def test_camel2under_output_has_no_uppercase(s):
-#     result = camel2under(s)
-#     assert not any(c.isupper() for c in result)
 from hypothesis import given, strategies as st
 from boltons.strutils import camel2under, under2camel
 
